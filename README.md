@@ -71,21 +71,12 @@ Press `?` or `F1` inside the editor to open the built-in help.
 
 ### Build (PyInstaller)
 
-To build a standalone Windows `.exe` (console mode), run this from a clean shell:
-
 ```powershell
 python -m pip install --upgrade --force-reinstall pyinstaller pyinstaller-hooks-contrib
-cd E:\EasyVim
-python -m PyInstaller --noconfirm --clean --onefile --console --name EasyVim --icon ".\images\icon.ico" ".\easyvim.py"
+python -m PyInstaller --noconfirm --clean --onefile --console --name EasyVim --icon "E:\EasyVim\images\icon.ico" "E:\EasyVim\easyvim.py"
 ```
 
-Output:
-
-```text
-E:\EasyVim\dist\EasyVim.exe
-```
-
-> Note: Use `--console` (not `--windowed`) because EasyVim is a terminal/TUI app. If PyInstaller fails with a hook/import error like `is_py315`, reinstall `pyinstaller` and `pyinstaller-hooks-contrib` as shown above.
+Output: `dist\EasyVim.exe`
 
 ---
 
@@ -140,21 +131,12 @@ Editör içindeyken `?` veya `F1` tuşuna basarak yerleşik yardımı açabilirs
 
 ### Derleme (PyInstaller)
 
-Tek dosya Windows `.exe` üretmek için (konsol modu) şu komutları çalıştır:
-
 ```powershell
 python -m pip install --upgrade --force-reinstall pyinstaller pyinstaller-hooks-contrib
-cd E:\EasyVim
-python -m PyInstaller --noconfirm --clean --onefile --console --name EasyVim --icon ".\images\icon.ico" ".\easyvim.py"
+python -m PyInstaller --noconfirm --clean --onefile --console --name EasyVim --icon "E:\EasyVim\images\icon.ico" "E:\EasyVim\easyvim.py"
 ```
 
-Çıktı:
-
-```text
-E:\EasyVim\dist\EasyVim.exe
-```
-
-> Not: EasyVim bir terminal/TUI uygulaması olduğu için `--console` kullanılmalı (`--windowed` değil). PyInstaller `is_py315` gibi bir hook/import hatası verirse, yukarıdaki gibi `pyinstaller` ve `pyinstaller-hooks-contrib` paketlerini yeniden kur.
+Çıktı: `dist\EasyVim.exe`
 
 ---
 
